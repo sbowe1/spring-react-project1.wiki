@@ -18,8 +18,7 @@
 
 `page.tsx`
 * Special Next.js files that export a React component
-* Required for a given route to be accessible
-* In other words, only the content inside a page.tsx is publicly accessible.
+* Required for a given route to be accessible. _In other words, only the content inside a page.tsx is publicly accessible._
 
 `/public`
 * The directory that houses static assets to be served, such as images.

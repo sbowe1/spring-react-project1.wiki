@@ -1,4 +1,4 @@
-# front end
+# Front end
 
 * React v18
 * Typescript v5

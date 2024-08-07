@@ -4,9 +4,7 @@
 * Typescript v5
 * Next.js v14.2.5
 
-## Next.js
-
-_"...create high-quality web applications with the power of React components." -[Next.js](https://nextjs.org/)_
+## [Next.js](https://nextjs.org/)
 
 `/p1-frontend`
 * top-level front end directory
@@ -21,6 +19,13 @@ _"...create high-quality web applications with the power of React components." -
 * a special Next.js file that exports a React component
 * required for a given route to be accessible
 * in other words, only the content inside page.tsx is publicly accessible
+
+`/public`
+* serve static assets, such as images
+
+`<Image> Component`
+* an extension of the HTML <img> tag
+* [automatic image optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images#the-image-component)
 
 **how routes work with Next.js**
 > Next.js uses file-system routing where folders are used to create nested routes. Each folder represents a route segment that maps to a URL segment.

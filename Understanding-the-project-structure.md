@@ -7,10 +7,10 @@
 `/p1-frontend`
 * The top-level front end directory
 
+## [Next.js](https://nextjs.org/)
+
 `/p1-frontend/app/layout.tsx`
 * The top-level front end component
-
-## [Next.js](https://nextjs.org/)
 
 `layout.tsx`
 * Special Next.js files that house UIs to be shared between multiple pages

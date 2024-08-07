@@ -1,3 +1,5 @@
+# Getting started
+
 Clone and pull the project down to your local machine.
 
 `git clone git@github.com:sbowe1/spring-react-project1.git`

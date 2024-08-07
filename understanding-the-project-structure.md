@@ -7,25 +7,26 @@
 ## [Next.js](https://nextjs.org/)
 
 `/p1-frontend`
-* top-level front end directory
+* The top-level front end directory
 
 `/p1-frontend/app/layout.tsx`
-* top-level front end component
+* The top-level front end component
 
 `layout.tsx`
-* a special Next.js file that houses UIs to be shared between multiple pages
+* Special Next.js files that house UIs to be shared between multiple pages
+* Supports partial rendering, meaning that only the route segments that changed on navigation would re-render on the client while any shared segments are preserved. _In other words, improved performance by only re-rendering what has changed._
 
 `page.tsx`
-* a special Next.js file that exports a React component
-* required for a given route to be accessible
-* in other words, only the content inside page.tsx is publicly accessible
+* Special Next.js files that export a React component
+* Required for a given route to be accessible
+* In other words, only the content inside a page.tsx is publicly accessible.
 
 `/public`
-* serve static assets, such as images
+* The directory that houses static assets to be served, such as images.
 
 `<Image> Component`
-* an extension of the HTML <img> tag
-* [automatic image optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images#the-image-component)
+* An extension of the HTML <img> tag
+* Enables [automatic image optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images#the-image-component)
 
 **How do I set up nested routes?**
 > Next.js uses file-system routing where folders are used to create nested routes. Each folder represents a route segment that maps to a URL segment.
@@ -36,5 +37,5 @@
 
 ![image](https://github.com/user-attachments/assets/36337258-4edf-4bcb-9f76-1049b8faedfb)
 
-## Tailwind
-_"...a CSS framework that speeds up the development process by allowing you to quickly write [utility classes](https://tailwindcss.com/docs/utility-first) directly in your TSX markup." -[Tailwind](https://tailwindcss.com/)_
+## [Tailwind](https://tailwindcss.com/)
+_"...a CSS framework that speeds up the development process by allowing you to quickly write [utility classes](https://tailwindcss.com/docs/utility-first) directly in your TSX markup." -Tailwind docs_

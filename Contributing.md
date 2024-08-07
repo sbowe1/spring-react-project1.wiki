@@ -1,6 +1,4 @@
-Welcome to the spring-react-project1 wiki!
-
-## Contributing
+# Contributing
 
 Clone and pull the project down to your local machine.
 

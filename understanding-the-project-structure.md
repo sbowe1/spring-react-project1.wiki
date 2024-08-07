@@ -13,7 +13,7 @@
 * top-level front end component
 
 `layout.tsx`
-* houses UIs to be shared between multiple pages
+* a special Next.js file that houses UIs to be shared between multiple pages
 
 `page.tsx`
 * a special Next.js file that exports a React component
@@ -27,7 +27,7 @@
 * an extension of the HTML <img> tag
 * [automatic image optimization](https://nextjs.org/learn/dashboard-app/optimizing-fonts-images#the-image-component)
 
-**how routes work with Next.js**
+**How do I set up nested routes?**
 > Next.js uses file-system routing where folders are used to create nested routes. Each folder represents a route segment that maps to a URL segment.
 
 ![image](https://github.com/user-attachments/assets/30887b7c-4a42-4c61-b42d-90c245ce38eb)
